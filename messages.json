@@ -1,8 +1,8 @@
 {
-  "id": 4,
-  "active": false,
-  "target_versions": ["v1.8.0"],
-  "title": "Upcoming update",
-  "message": "Dear Users! A small update will be released in the coming weeks, bringing several fixes, quality-of-life improvements, and new features to the 3D planner. If anyone has a specific request or an existing graft strut template they would like us to implement, please send it to us in the next few days. Use endodraft@gmail.com or one of our contact at the Help menu.",
+  "id": 5,
+  "active": true,
+  "target_versions": ["v1.8.1"],
+  "title": "v1.8.1 update",
+  "message": "Check out what's new in this version at: www.endodraft.com/#release-notes",
   "type": "info"
 }
